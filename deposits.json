@@ -1,0 +1,7 @@
+[ {
+  "principal" : 10000.0,
+  "rate" : 0.1,
+  "years" : 12.0,
+  "currency" : "EUR",
+  "compoundsPerYear" : 100
+} ]
